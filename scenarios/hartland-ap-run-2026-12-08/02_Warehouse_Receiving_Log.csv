@@ -1,0 +1,22 @@
+Receipt ID,Date Recv,PO Ref,Supplier,Part No,Item Summary,UOM,Qty Recv,Packing Slip #,Carrier,Received By,Dock Notes
+RCV-4802,2026-11-19,PO-2026-1134,Lakeview Fastener & Strut,STR-158-10G,1-5/8 Slotted Strut 10ft,EA,50,LV-89104,Dayton Freight,M. Torres,Bundles intact
+RCV-4802,2026-11-19,PO-2026-1134,Lakeview Fastener & Strut,HDW-38-CHN,3/8 Spring Channel Nut (100/bx),BOX,12,LV-89104,Dayton Freight,M. Torres,
+RCV-4805,2026-11-21,PO-2026-1138,Northstar Motors & Drives,MTR-CFM-050,1/2 HP Condenser Fan Motor,EA,12,NS-51020-1,FedEx Freight,D. Kowalski,Shipment 1 of 2; 8 motors remaining
+RCV-4805,2026-11-21,PO-2026-1138,Northstar Motors & Drives,CAP-RUN-455,45+5 uF 440V Dual Run Cap,EA,50,NS-51020-1,FedEx Freight,D. Kowalski,Complete
+RCV-4808,2026-11-24,PO-2026-1141,Kestrel Flow Controls,VLV-BV-075LF,3/4 LF Brass Ball Valve Sweat,EA,72,KFC-77401-A,UPS Ground,M. Torres,Partial ship: 3 master cartons (72 pcs). Slip notes 48 pcs backordered ETA 12/16
+RCV-4808,2026-11-24,PO-2026-1141,Kestrel Flow Controls,VLV-BV-100LF,1 in LF Brass Ball Valve NPT,EA,60,KFC-77401-A,UPS Ground,M. Torres,Complete (2 cartons)
+RCV-4811,2026-11-25,PO-2026-1148,Badger Corrugated,PKG-RSC-181412,RSC Carton 18x14x12,EA,600,BC-2209,Badger Local Truck,D. Kowalski,1 pallet
+RCV-4811,2026-11-25,PO-2026-1148,Badger Corrugated,PKG-RSC-241818,Heavy Carton 24x18x18 DW,EA,400,BC-2209,Badger Local Truck,D. Kowalski,2 pallets
+RCV-4811,2026-11-25,PO-2026-1148,Badger Corrugated,PKG-TAPE-371,3M 371 Sealing Tape Case,CASE,10,BC-2209,Badger Local Truck,D. Kowalski,
+RCV-4815,2026-11-27,PO-2026-1155,Summit Safety & MRO,PPE-GLV-NITL,MaxiFlex Nitrile Gloves Lrg Doz,DOZ,15,SM-11902,UPS Ground,M. Torres,
+RCV-4815,2026-11-27,PO-2026-1155,Summit Safety & MRO,PPE-GLASS-CLR,Anti-Fog Safety Glasses 12/bx,BOX,8,SM-11902,UPS Ground,M. Torres,
+RCV-4819,2026-11-28,PO-2026-1159,Lakeview Fastener & Strut,ROD-38-10Z,All-Thread Rod 3/8 x 10ft,EA,80,LV-89411,Our Truck (Will Call),R. Jenkins,Picked up at Lakeview counter
+RCV-4819,2026-11-28,PO-2026-1159,Lakeview Fastener & Strut,CLM-BM-38,3/8 Beam Clamp,EA,100,LV-89411,Our Truck (Will Call),R. Jenkins,
+RCV-4821,2026-11-29,PO-2026-1152,CopperState Tube & Fittings,COP-L-075-10,3/4 Type L Copper Tube 10ft,EA,100,CST-30918,XPO LTL,D. Kowalski,
+RCV-4821,2026-11-29,PO-2026-1152,CopperState Tube & Fittings,FIT-EL90-075,3/4 Copper 90 Elbow (25/bag),BAG,16,CST-30918,XPO LTL,D. Kowalski,
+RCV-4821,2026-11-29,PO-2026-1152,CopperState Tube & Fittings,SLD-SIL-15,15% Silver Brazing Rod 1lb,TUBE,8,CST-30918,XPO LTL,D. Kowalski,"DAMAGE/SHORT: 10 shipped, 2 tubes crushed/split open. Driver signed BOL exception #XPO-9921; 8 accepted"
+RCV-4823,2026-12-01,PO-2026-1138,Northstar Motors & Drives,MTR-CFM-050,1/2 HP Condenser Fan Motor,EA,8,NS-51020-2,FedEx Freight,M. Torres,Shipment 2 of 2 - PO now complete
+RCV-4826,2026-12-02,PO-2026-1163,Kestrel Flow Controls,VLV-CHK-050,1/2 Bronze Spring Check Valve,EA,40,KFC-77619,UPS Ground,M. Torres,
+RCV-4828,2026-12-03,PO-2026-1168,Summit Safety & MRO,MRO-MAT-3X5,Anti-Fatigue Rubber Mat 3x5,EA,6,SM-12088,FedEx Ground,D. Kowalski,
+RCV-4830,2026-12-04,PO-2026-1170,CopperState Tube & Fittings,FIT-TEE-075,3/4 Copper Tee (25/bag),BAG,12,CST-31102,UPS Ground,M. Torres,
+RCV-4830,2026-12-04,PO-2026-1170,CopperState Tube & Fittings,FLX-PAST-8OZ,Soldering Flux Paste 8oz,EA,24,CST-31102,UPS Ground,M. Torres,

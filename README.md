@@ -19,6 +19,8 @@
    UI / UX 视觉与交互设计规范：审美定位、色彩与字体系统、首屏工作台线框布局、组件状态机、独立站与 `?embed=1` 内嵌模式适配、移动端降级策略。
 4. **[04-roadmap-and-collaboration-sop.md](./docs/04-roadmap-and-collaboration-sop.md)**
    Top 1–Top 5 工具排期路线图、跨岗协作 SOP（对接写文/视频/社区同事的素材包交付清单）、出厂验收门禁（DoD）与漏斗指标归因。
+5. **[scenarios/hartland-ap-run-2026-12-08/](./scenarios/hartland-ap-run-2026-12-08/SCENARIO_WALKTHROUGH.md)**
+   首款工具真实业务场景包（Hartland 机电分销公司 12 月首周应付账款核单批次）：含 3 份来自不同角色/系统的原始导出 CSV、1 份合并三页签 `.xlsx` 工作簿及经办人视角核对底稿。
 
 ---
 

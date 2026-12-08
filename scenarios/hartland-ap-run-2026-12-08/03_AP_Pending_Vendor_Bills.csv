@@ -1,0 +1,25 @@
+Bill Ref,Bill Date,Due Date,Vendor,Customer PO,Line #,Item Code,Line Description,Qty Billed,Rate,Line Amount,Intake Source
+INV-60419,2026-11-20,2026-12-20,Lakeview Fastener & Strut Inc.,PO-2026-1134,1,STR-158-10G,P1000T 1-5/8 x 10ft Pre-Galv Slotted Strut,50,21.80,1090.00,ap@hartlandmech.com PDF
+INV-60419,2026-11-20,2026-12-20,Lakeview Fastener & Strut Inc.,PO-2026-1134,2,HDW-38-CHN,3/8-16 Spring Nut EG 100/Box,12,34.50,414.00,ap@hartlandmech.com PDF
+INV-60419,2026-11-20,2026-12-20,Lakeview Fastener & Strut Inc.,PO-2026-1134,3,FREIGHT,Prepaid Regional LTL Delivery Charge,1,38.00,38.00,ap@hartlandmech.com PDF
+9314801904,2026-11-22,2026-12-22,Northstar Motors & Drives Supply,PO-2026-1138,1,MTR-CFM-050,1/2HP 208-230V 1075RPM Condenser Fan Motor,12,118.00,1416.00,EDI / Portal CSV
+9314801904,2026-11-22,2026-12-22,Northstar Motors & Drives Supply,PO-2026-1138,2,CAP-RUN-455,45/5 MFD 440V Oval Run Capacitor,50,8.60,430.00,EDI / Portal CSV
+SI-108842,2026-11-25,2026-12-25,Kestrel Flow Controls Corp.,PO-2026-1141,1,VLV-BV-075LF,3/4 in LF Forged Brass Ball Valve Sweat,120,14.80,1776.00,ap@hartlandmech.com PDF
+SI-108842,2026-11-25,2026-12-25,Kestrel Flow Controls Corp.,PO-2026-1141,2,VLV-BV-100LF,1 in LF Forged Brass Ball Valve Threaded NPT,60,26.40,1584.00,ap@hartlandmech.com PDF
+4419,2026-11-26,2026-12-26,Badger Corrugated & Packaging LLC,PO-2026-1148,1,,Corrugated Shipping Cartons & 3M Tape - Complete per PO-2026-1148,1,2310.00,2310.00,Dext OCR Scan
+4419,2026-11-26,2026-12-26,Badger Corrugated & Packaging LLC,PO-2026-1148,2,,Local LTL Delivery & Liftgate Surcharge,1,165.00,165.00,Dext OCR Scan
+SM-90214,2026-11-28,2026-12-28,Summit Safety & MRO Direct,PO-2026-1155,1,PPE-GLV-NITL,MaxiFlex Ultimate Nitrile Gloves Sz L (12 Pair),15,46.80,702.00,ap@hartlandmech.com PDF
+SM-90214,2026-11-28,2026-12-28,Summit Safety & MRO Direct,PO-2026-1155,2,PPE-GLASS-CLR,ANSI Z87 Anti-Fog Clear Glasses (12/Box @ $2.2778/ea),8,27.3338,218.67,ap@hartlandmech.com PDF
+INV-60682,2026-11-29,2026-12-29,Lakeview Fastener & Strut Inc.,PO-2026-1159,1,ROD-38-10Z,3/8-16 x 10ft Zinc All-Thread Rod,80,6.40,512.00,Counter Pickup Receipt/Bill
+INV-60682,2026-11-29,2026-12-29,Lakeview Fastener & Strut Inc.,PO-2026-1159,2,CLM-BM-38,3/8 in Malleable Beam Clamp,100,2.95,295.00,Counter Pickup Receipt/Bill
+CS-78310,2026-11-30,2026-12-30,CopperState Tube & Fittings,PO-2026-1152,1,COP-L-075-10,3/4 in Type L Hard Copper Pipe 10ft,100,28.40,2840.00,ap@hartlandmech.com PDF
+CS-78310,2026-11-30,2026-12-30,CopperState Tube & Fittings,PO-2026-1152,2,FIT-EL90-075,3/4 in Wrot Copper 90 Elbow (Bag/25),16,29.75,476.00,ap@hartlandmech.com PDF
+CS-78310,2026-11-30,2026-12-30,CopperState Tube & Fittings,PO-2026-1152,3,SLD-SIL-15,15% Silver Brazing Alloy 1 lb Tube,10,64.00,640.00,ap@hartlandmech.com PDF
+9314802488,2026-12-02,2027-01-01,Northstar Motors & Drives Supply,PO-2026-1138,1,MTR-CFM-050,1/2HP 208-230V 1075RPM Condenser Fan Motor (Backorder Release),8,118.00,944.00,EDI / Portal CSV
+SI-109105,2026-12-03,2027-01-02,Kestrel Flow Controls Corp.,PO-2026-1163,1,VLV-CHK-050,1/2 in Bronze Spring Check Valve 200 WOG,40,19.25,770.00,ap@hartlandmech.com PDF
+PO-2026-1168,2026-12-04,2027-01-03,Summit Safety & MRO Direct,,1,MRO-MAT-3X5,3ft x 5ft Anti-Fatigue Drainage Rubber Shop Mat (Ref Inv #SM-90409),6,78.00,468.00,Dext OCR Scan
+CS-78544,2026-12-05,2027-01-04,CopperState Tube & Fittings,PO-2026-1170,1,FIT-TEE-075,3/4 in Wrot Copper Tee CxCxC (Bag/25),12,41.50,498.00,ap@hartlandmech.com PDF
+CS-78544,2026-12-05,2027-01-04,CopperState Tube & Fittings,PO-2026-1170,2,FLX-PAST-8OZ,8 oz Water-Soluble Lead-Free Soldering Flux,24,7.25,174.00,ap@hartlandmech.com PDF
+INV-60419R,2026-12-05,2026-12-20,Lakeview Fastener & Strut Inc.,PO-2026-1134,1,STR-158-10G,P1000T 1-5/8 x 10ft Pre-Galv Slotted Strut (Statement Copy),50,21.80,1090.00,Dext OCR Scan
+INV-60419R,2026-12-05,2026-12-20,Lakeview Fastener & Strut Inc.,PO-2026-1134,2,HDW-38-CHN,3/8-16 Spring Nut EG 100/Box,12,34.50,414.00,Dext OCR Scan
+INV-60419R,2026-12-05,2026-12-20,Lakeview Fastener & Strut Inc.,PO-2026-1134,3,FREIGHT,Prepaid Regional LTL Delivery Charge,1,38.00,38.00,Dext OCR Scan
