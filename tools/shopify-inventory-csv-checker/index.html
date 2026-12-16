@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!--policy-->
+    <title>Free Shopify Inventory CSV Checker | dutifly</title>
+    <meta name="description" content="Check a Shopify Inventory All states CSV for bad quantities or duplicate locations. Turn a stock count into a clean update and verify what changed, free and without uploads." />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <script type="module" src="/src/tools/shopify-inventory/App.tsx"></script>
+  </head>
+  <body>
+    <header class="sitehead">
+      <nav aria-label="Site navigation">
+        <a class="brand" href="/"><span class="mark">d</span> dutifly <span class="sep">/</span><small>Tools</small></a>
+        <label class="theme-label">Theme <select id="theme">
+          <option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option>
+        </select></label>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <span class="eyebrow"><i></i> 03 / SHOPIFY INVENTORY</span>
+        <h1>Shopify Inventory CSV Checker</h1>
+        <p>Check on-hand quantities by location, build an update from warehouse counts and verify it after import.</p>
+      </section>
+      <div id="inventory-workbench"><noscript>This free tool runs locally in your browser. Enable JavaScript to check your CSV.</noscript></div>
+      <section class="guide inv-guide" aria-labelledby="inv-guide-title">
+        <span class="eyebrow">FIELD GUIDE</span><h2 id="inv-guide-title">Shopify inventory CSV troubleshooting</h2>
+        <details><summary>Why did Shopify import my CSV without changing inventory?</summary><p>For an All states export, put the target in <strong>On hand (new)</strong>. <strong>On hand (current)</strong> is the original snapshot, and <strong>Available (not editable)</strong> is read-only in this format. A blank target means no change. To check a stale snapshot or actual result, use a fresh export and review the Shopify import email.</p></details>
+        <details><summary>Where do I get the right Shopify CSV?</summary><p>In Shopify admin, open Products → Inventory, export <strong>All states</strong> and include all locations you intend to update. The Available-only and product exports have different layouts.</p></details>
+        <details><summary>Can I update multiple locations or combine warehouse bins?</summary><p>Yes. Keep one row per Shopify variant and location. Warehouse rows for the same SKU and location can be added together when each has a distinct bin code. Missing counts never clear stock. Only an explicit target of zero does.</p></details>
+        <details><summary>Does the checker upload or change inventory?</summary><p>No files leave your browser. You import the resulting CSV yourself. A fresh export lets you check observed quantities; activity like orders or stock adjustments may move them after import.</p></details>
+        <p><a href="https://help.shopify.com/en/manual/inventory-and-locations/setup/inventory-csv" target="_blank" rel="noopener noreferrer">Shopify’s inventory CSV guide ↗</a></p>
+      </section>
+    </main>
+    <footer>dutifly tools <span>Local-first spreadsheet utilities</span></footer>
+  </body>
+</html>

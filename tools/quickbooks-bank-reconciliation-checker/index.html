@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!--policy-->
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <title>Free QuickBooks Bank Reconciliation Checker | dutifly</title>
+    <meta
+      name="description"
+      content="Compare a bank CSV with a QuickBooks Online register or Excel report. Find possible duplicates, missing entries and uncleared transactions even when totals agree. Files stay local."
+    />
+    <script type="module" src="/src/tools/quickbooks-bank/App.tsx"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "QuickBooks Bank Reconciliation Checker",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="sitehead">
+      <nav aria-label="Site navigation">
+        <a class="brand" href="/"
+          ><span class="mark">d</span> dutifly <span class="sep">/</span
+          ><small>Tools</small></a
+        >
+        <label class="theme-label"
+          >Theme
+          <select id="theme">
+            <option value="auto">Auto</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select></label
+        >
+      </nav>
+    </header>
+    <main class="qb-page">
+      <section class="hero">
+        <span class="eyebrow"><i></i> 04 / BOOKKEEPING</span>
+        <h1>QuickBooks Bank Reconciliation Checker</h1>
+        <p>
+          Compare your bank or card statement with QuickBooks Online to spot
+          duplicates, missing entries and timing differences.
+        </p>
+      </section>
+      <div id="qb-root">
+        <noscript>Enable JavaScript to check your files locally.</noscript>
+      </div>
+      <section class="guide" aria-labelledby="qb-guide-title">
+        <span class="eyebrow">FIELD GUIDE</span>
+        <h2 id="qb-guide-title">Which files do I need?</h2>
+        <details>
+          <summary>Where do I find my QuickBooks Online transactions?</summary>
+          <p>
+            In Chart of accounts, select the bank or card and choose
+            <strong>View register</strong>. Export the statement period, or use
+            the <strong>Transaction Detail by Account</strong> Excel report.
+            Include payees, memos and references where available.
+            <a
+              href="https://quickbooks.intuit.com/learn-support/en-us/help-article/report-management/export-reports-excel-quickbooks-online/L7iAoP97n_US_en_US"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Intuit’s Excel export guide ↗</a
+            >
+          </p>
+        </details>
+        <details>
+          <summary>How should I export bank or card activity?</summary>
+          <p>
+            Download posted activity for the same period as CSV, Excel, TSV or
+            Web Connect (OFX, QFX, QBO). Include date, description and amount or
+            separate withdrawal and deposit columns. For shared statements,
+            confirm the cards and charge direction together.
+          </p>
+        </details>
+        <details>
+          <summary>Why can totals match while entries are missing?</summary>
+          <p>
+            A duplicate $120 payment can offset a missing $120 purchase. Net
+            difference compares bank activity minus QuickBooks activity,
+            excluding opening and closing balances.
+          </p>
+        </details>
+        <details>
+          <summary>How do I check timing differences and payouts?</summary>
+          <p>
+            Check for a matching check number and amount on the next statement.
+            For a net payout, compare the batch ID and total after fees with the
+            payout report.
+          </p>
+        </details>
+        <details>
+          <summary>How do I verify an amount mismatch?</summary>
+          <p>
+            Compare the two entries with the receipt, including taxes and tips.
+            The highlighted amount is the gap between the records.
+          </p>
+        </details>
+        <details>
+          <summary>Where are files and notes stored?</summary>
+          <p>
+            Files and notes stay in this browser. Download your workbook before
+            closing or changing files. Rule changes keep reviews for unchanged
+            groups and move older notes to Prior review.
+          </p>
+          <p>
+            This independent tool is not affiliated with Intuit and cannot edit
+            QuickBooks.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>dutifly tools<span>Local-first spreadsheet utilities</span></footer>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+.inv-app .actions, .inv-app .filebar, .inv-app .filebar > div, .inv-app .report-head { flex-wrap: wrap; }
+.inv-app .report-head h2 { font-size: 20px; }
+.inv-app .actions { gap: 8px; }
+.inv-mapping { border-bottom: 1px solid var(--line); padding: 12px 0; font-size: 13px; }
+.inv-mapping summary { font-weight: 600; }
+.inv-mapping-grid:not(:empty) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px; margin-top: 12px; }
+.inv-mapping-grid label { min-width: 0; overflow-wrap: anywhere; color: var(--muted); }
+.inv-mapping-grid select { width: 100%; margin-top: 4px; color: var(--ink); }
+.inv-mapping p, .inv-note { font-size: 13px; margin: 10px 0; overflow-wrap: anywhere; }
+.inv-mapping p, .inv-note[role="status"] { color: var(--warn); }
+.inv-filters, .inv-search, .inv-pager { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.inv-filters { justify-content: space-between; }
+.inv-search, .inv-pager { font-size: 13px; color: var(--muted); }
+.inv-search input { color: var(--ink); min-width: 0; }
+.inv-pager { justify-content: flex-end; margin-top: 9px; }
+.inv-table { margin-top: 9px; overflow: auto; }
+.inv-table table { width: 100%; min-width: 565px; border-collapse: collapse; font-size: 13px; }
+.inv-table th, .inv-table td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+.inv-table th { background: var(--soft); font-size: 12px; color: var(--muted); }
+.inv-table td:first-child { width: 25%; }
+.inv-table td:nth-child(2), .inv-table td:nth-child(3) { width: 13%; font-variant-numeric: tabular-nums; }
+.inv-table td > span:not(.inv-chip), .inv-table td small { display: block; }
+.inv-table td small { margin-top: 3px; font-size: 11px; }
+.inv-chip { font-weight: 700; color: var(--muted); }
+.inv-chip.ready { color: var(--accent); }
+.inv-chip.blocked { color: var(--critical); }
+.inv-target { width: 82px; }
+.inv-empty { padding: 13px; font-size: 13px; }
+.inv-guide > p { margin-top: 12px; font-size: 14px; }
+@media (max-width: 700px) {
+  .inv-app .tabs { gap: 0; flex-wrap: wrap; }
+  .inv-app .tabs button { padding: 8px 6px; }
+  .inv-app .filebar > div { gap: 6px; }
+  .inv-app .filebar button { padding: 7px 9px; }
+}

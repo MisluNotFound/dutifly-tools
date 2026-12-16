@@ -1,0 +1,10 @@
+﻿Receipt No.,Receipt Line,Transaction Date,PO No.,PO Line,Vendor ID,Vendor Name,Item No.,Item Description,UOM,Quantity Change,Transaction Type,Posting Status,Warehouse,Original Receipt No.,Warehouse Notes
+RC-9201,10,11/23/2026,PO-6310,10,VN-041,Miami Valley Motion,DS-115,Photoelectric sensor,EA,25,PO Receipt,Posted,DAY-MAIN,,
+RC-9202,10,11/24/2026,PO-6311,10,VN-027,Fairbank Industrial Supply,BR-207,Zinc angle bracket,EA,20,PO Receipt,Posted,DAY-MAIN,,
+RC-9203,10,11/25/2026,PO-6311,20,VN-027,Fairbank Industrial Supply,BR-207,Zinc angle bracket,EA,40,PO Receipt,Posted,DAY-MAIN,,
+RC-9204,10,11/27/2026,PO-6312,10,VN-067,Summit Line Electric,VC-441,Valve coil 24 VDC,EA,16,PO Receipt,Posted,DAY-MAIN,,
+RC-9205,10,11/30/2026,PO-6312,10,VN-067,Summit Line Electric,VC-441,Valve coil 24 VDC,EA,4,PO Receipt,Draft,DAY-MAIN,,Dock count pending
+RC-9206,10,11/30/2026,PO-6313,10,VN-027,Fairbank Industrial Supply,GS-201,Buna-N gasket,EA,120,PO Receipt,Posted,DAY-MAIN,,
+RC-9207,10,11/30/2026,PO-6314,10,VN-093,Westfield Dock & Freight,PN-011,Control enclosure 12 x 10 in.,EA,10,PO Receipt,Posted,DAY-MAIN,,
+RC-9208,10,11/30/2026,PO-6315,10,VN-041,Miami Valley Motion,FT-205,Push-in tube fitting 1/4 in.,EA,40,PO Receipt,Posted,DAY-MAIN,,
+RC-9209,10,11/30/2026,PO-6316,10,VN-067,Summit Line Electric,CB-101,Control cable 100 ft,RL,1,PO Receipt,Posted,DAY-MAIN,,

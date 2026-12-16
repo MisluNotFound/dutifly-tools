@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!--policy-->
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <title>3-Way Match Exception Checker | dutifly tools</title>
+    <meta
+      name="description"
+      content="Compare purchase orders, goods receipts and vendor invoices. Find partial deliveries, duplicate bills and freight differences in your browser. No signup or uploads."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "3-Way Match Exception Checker",
+            "operatingSystem": "Web browser",
+            "applicationCategory": "BusinessApplication",
+            "description": "Compare purchase orders, goods receipts and vendor invoices. Find partial deliveries, duplicate bills and freight differences in your browser. No signup or uploads.",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can I use this without a goods receipt file?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Add purchase orders and vendor bills for a two-way match. Add receipts for a three-way check that compares cumulative billed quantities with deliveries."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which columns do my exports need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Purchase orders need a PO number, vendor, quantity and unit price. Bills need an invoice number, vendor, quantity and unit price; include the PO reference and SKU when available. Receipts need a PO number, SKU and received quantity. Use one currency per run. The checker recognizes common aliases and lets you choose unfamiliar columns."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I review a difference?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open an invoice to see its PO lines, receipts and bill entries together. Add an audit note, hold it for review, or approve the variance. Export the dispute list or the approved bill lines, then map the columns to your accounting system."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where are my files stored?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Files are read into browser memory. Nothing is uploaded, and refreshing the page clears the files, decisions and notes. Export any report you want to keep before leaving."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </head>
+  <body>
+    <header class="sitehead">
+      <nav>
+        <a class="brand" href="/"
+          ><span class="mark">d</span> dutifly <span class="sep">/</span>
+          <small>Tools</small></a
+        ><label class="theme-label"
+          >Theme
+          <select id="theme" aria-label="Color theme">
+            <option value="auto">Auto</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select></label
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <span class="eyebrow"><i></i> 01 / ACCOUNTS PAYABLE</span>
+        <h1>3-Way Match Checker</h1>
+        <p>
+          Spot the difference between what you ordered, what arrived, and what
+          you were billed.
+        </p>
+      </section>
+      <div id="workbench">
+        <noscript
+          >Enable JavaScript to check files locally in your browser.</noscript
+        >
+      </div>
+      <section class="guide">
+        <span class="eyebrow">FIELD GUIDE</span>
+        <h2>What to look for</h2>
+        <div class="guide-grid">
+          <article>
+            <b>Partial deliveries</b>
+            <p>Check whether a bill includes stock that hasn’t arrived yet.</p>
+          </article>
+          <article>
+            <b>Consolidated lines</b>
+            <p>
+              Compare a single billed amount against several purchase order
+              items.
+            </p>
+          </article>
+          <article>
+            <b>Unexpected charges</b>
+            <p>
+              Review freight above the agreed cap and changes in unit price.
+            </p>
+          </article>
+          <article>
+            <b>Repeat invoices</b>
+            <p>
+              Catch a resent bill with a revised number before paying it twice.
+            </p>
+          </article>
+        </div>
+        <h2>Common questions</h2>
+        <details>
+          <summary>Can I use this without a goods receipt file?</summary>
+          <p>
+            Yes. Add purchase orders and vendor bills for a two-way match. Add
+            receipts for a three-way check that compares cumulative billed
+            quantities with deliveries.
+          </p>
+        </details>
+        <details>
+          <summary>Which columns do my exports need?</summary>
+          <p>
+            Purchase orders need a PO number, vendor, quantity and unit price.
+            Bills need an invoice number, vendor, quantity and unit price;
+            include the PO reference and SKU when available. Receipts need a PO
+            number, SKU and received quantity. Use one currency per run. The
+            checker recognizes common aliases and lets you choose unfamiliar
+            columns.
+          </p>
+        </details>
+        <details>
+          <summary>How do I review a difference?</summary>
+          <p>
+            Open an invoice to see its PO lines, receipts and bill entries
+            together. Add an audit note, hold it for review, or approve the
+            variance. Export the dispute list or the approved bill lines, then
+            map the columns to your accounting system.
+          </p>
+        </details>
+        <details>
+          <summary>Where are my files stored?</summary>
+          <p>
+            Files are read into browser memory. Nothing is uploaded, and
+            refreshing the page clears the files, decisions and notes. Export
+            any report you want to keep before leaving.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      dutifly tools <span>Local-first spreadsheet utilities</span>
+    </footer>
+  </body>
+</html>

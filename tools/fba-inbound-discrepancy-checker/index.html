@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!--policy-->
+    <title>FBA Inbound Discrepancy Checker | dutifly</title>
+    <meta
+      name="description"
+      content="Compare FBA shipments against Inventory Ledger receipts and reimbursements. Review warehouse reversals, export evidence and draft a case in your browser."
+    />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <script type="module" src="/src/tools/fba-inbound/App.tsx"></script>
+  </head>
+  <body>
+    <header class="sitehead">
+      <nav aria-label="Site navigation">
+        <a class="brand" href="/"
+          ><span class="mark">d</span> dutifly <span class="sep">/</span>
+          <small>Tools</small></a
+        >
+        <label class="theme-label"
+          >Theme
+          <select id="theme">
+            <option value="auto">Auto</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select></label
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <span class="eyebrow"><i></i> 02 / AMAZON FBA</span>
+        <h1>FBA Inbound Discrepancy Checker</h1>
+        <p>
+          Compare what you shipped with Amazon’s Inventory Ledger receipts and prior reimbursements.
+        </p>
+      </section>
+      <div id="workbench">
+        <noscript
+          >This tool needs JavaScript to process reports locally.</noscript
+        >
+      </div>
+      <section class="guide">
+        <span class="eyebrow">FIELD GUIDE</span>
+        <h2>From your shipment export to a case draft</h2>
+        <div class="guide-grid">
+          <article>
+            <h3>1. Gather your reports</h3>
+            <p>
+              Use up to 50 shipped files, one Inventory Ledger Detailed View
+              export and an optional Reimbursements Report. Use files from the
+              same seller account and marketplace.
+            </p>
+          </article>
+          <article>
+            <h3>2. Review the receipt trail</h3>
+            <p>
+              Open a shipment to inspect signed quantities and fulfillment
+              centers, separate inbound damage, and verify paid reimbursements
+              or possible SKU mis-scans.
+            </p>
+          </article>
+          <article>
+            <h3>3. Check eligibility</h3>
+            <p>
+              Open the shipment’s Contents tab in
+              <a href="https://sellercentral.amazon.com/" target="_blank" rel="noreferrer">Seller Central ↗</a>
+              to check investigation eligibility and the filing deadline before sending your case.
+            </p>
+          </article>
+        </div>
+        <details>
+          <summary>Where do I get Inventory Ledger Detailed View?</summary>
+          <p>
+            In Seller Central, go to Reports → Fulfillment → Inventory Ledger.
+            Select Detailed View and export the date range covering your
+            shipments. Summary View lacks shipment reference IDs.
+          </p>
+        </details>
+        <details>
+          <summary>What does the review countdown mean?</summary>
+          <p>
+            It uses a configurable internal threshold for prioritizing your
+            audit. Check the verified delivery date and Seller Central’s
+            investigation eligibility when filing a claim.
+          </p>
+        </details>
+        <details>
+          <summary>Does this tool send a claim?</summary>
+          <p>
+            No. The reports stay in your browser. You can copy an English draft
+            and review it before manually submitting through Seller Central.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      dutifly tools <span>Local-first spreadsheet utilities</span>
+    </footer>
+  </body>
+</html>

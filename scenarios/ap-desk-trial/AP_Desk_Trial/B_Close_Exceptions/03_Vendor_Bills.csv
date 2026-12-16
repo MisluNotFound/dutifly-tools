@@ -1,0 +1,11 @@
+﻿AP Voucher No.,Invoice Line,Vendor Invoice No.,Invoice Date,Vendor ID,Vendor Name,PO No.,PO Line,Item No.,Item Description,UOM,Billed Qty,Unit Cost (USD),Line Amount (USD),Currency,Payment Status,Document Type,Original Vendor Invoice No.
+AP-4880,10,MV-44115,11/24/2026,VN-041,Miami Valley Motion,PO-6310,10,DS-115,Photoelectric sensor,EA,25,42,1050.00,USD,Paid,Invoice,
+AP-4911,10,MV-44115,11/24/2026,VN-041,Miami Valley Motion,PO-6310,10,DS-115,Photoelectric sensor,EA,25,42,1050.00,USD,Open,Invoice,
+AP-4912,10,F-90206,11/29/2026,VN-027,Fairbank Industrial Supply,PO-6311,,BR-207,Zinc angle bracket,EA,60,8,480.00,USD,Open,Invoice,
+AP-4913,10,SE-3184,11/30/2026,VN-067,Summit Line Electric,PO-6312,10,VC-441,Valve coil 24 VDC,EA,20,30,600.00,USD,Open,Invoice,
+AP-4914,10,F-90207,11/30/2026,VN-027,Fairbank Industrial Supply,PO-6313,10,GS-201,Buna-N gasket,EA,120,2.8,336.00,USD,Open,Invoice,
+AP-4915,10,WF-82104,11/30/2026,VN-093,Westfield Dock & Freight,PO-6314,10,PN-011,Control enclosure 12 x 10 in.,EA,10,43,430.00,USD,Open,Invoice,
+AP-4915,20,WF-82104,11/30/2026,VN-093,Westfield Dock & Freight,PO-6314,20,FREIGHT,Inbound freight,EA,1,195,195.00,USD,Open,Invoice,
+AP-4916,10,MV-44211,11/30/2026,VN-041,Miami Valley Motion,PO-6315,30,FT-205,Push-in tube fitting 1/4 in.,EA,40,5,200.00,USD,Open,Invoice,
+AP-4917,10,SE-3187,11/30/2026,VN-067,Summit Line Electric,,,CB-101,Control cable 100 ft,RL,1,95,95.00,USD,Open,Invoice,
+AP-4918,10,SE-3188,11/30/2026,VN-067,Summit Line Electric,PO-6316,10,CB-101,Control cable 100 ft,RL,1,95,95.00,USD,Open,Invoice,

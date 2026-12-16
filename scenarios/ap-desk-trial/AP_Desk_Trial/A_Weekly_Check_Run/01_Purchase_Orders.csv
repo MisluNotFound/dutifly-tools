@@ -1,0 +1,9 @@
+﻿PO No.,PO Line,Vendor ID,Vendor Name,Order Date,Item No.,Item Description,UOM,Ordered Qty,Unit Cost (USD),Line Amount (USD),Currency
+PO-6210,10,VN-027,Fairbank Industrial Supply,11/20/2026,RG-317,Air regulator 3/8 in.,EA,48,34.25,1644.00,USD
+PO-6210,20,VN-027,Fairbank Industrial Supply,11/20/2026,GS-201,Buna-N gasket,EA,100,1.15,115.00,USD
+PO-6211,10,VN-041,Miami Valley Motion,11/20/2026,BL-060,Flanged bearing 5/8 in.,EA,60,12,720.00,USD
+PO-6212,10,VN-067,Summit Line Electric,11/20/2026,CB-101,Control cable 100 ft,RL,6,88.25,529.50,USD
+PO-6213,10,VN-027,Fairbank Industrial Supply,11/20/2026,PN-011,Control enclosure 12 x 10 in.,EA,12,26.5,318.00,USD
+PO-6213,20,VN-027,Fairbank Industrial Supply,11/20/2026,FREIGHT,Inbound freight,EA,1,45,45.00,USD
+PO-6214,10,VN-041,Miami Valley Motion,11/20/2026,BX-322,Corrugated shipper 32 in.,EA,24,4.8,115.20,USD
+PO-6215,10,VN-027,Fairbank Industrial Supply,11/20/2026,BR-207,Zinc angle bracket,EA,40,3.5,140.00,USD

@@ -1,0 +1,18 @@
+﻿PO No.,PO Line,Vendor ID,Vendor Name,Order Date,Expected Date,Item No.,Item Description,UOM,Ordered Qty,Unit Cost (USD),Line Amount (USD),Currency,Line Status
+PO-2611-138,10,V023,Cedar Ridge Components,11/24/2026,12/04/2026,PN-4408,"Air regulator, G1/4",EA,80,38.5,3080,USD,Open
+PO-2611-138,20,V023,Cedar Ridge Components,11/24/2026,12/04/2026,FT-0810,"Push-to-connect union, 8 mm",EA,40,5.2,208,USD,Open
+PO-2611-139,10,V046,Buckeye Motion Supply,11/25/2026,12/05/2026,BR-6062,"Deep-groove ball bearing, 62 x 16 mm",EA,100,17.2,1720,USD,Open
+PO-2611-139,20,V046,Buckeye Motion Supply,11/25/2026,12/05/2026,RN-M10,"Stainless locknut, M10",EA,16,1.35,21.6,USD,Open
+PO-2611-140,10,V031,Harbor Run Industrial,11/25/2026,12/04/2026,CB-1500,"Motor cable, 5 ft",EA,60,48,2880,USD,Open
+PO-2611-141,10,V023,Cedar Ridge Components,11/26/2026,12/05/2026,HG-1205,"Nylon cable carrier, 12 x 5 mm",FT,100,12.6,1260,USD,Open
+PO-2611-142,10,V046,Buckeye Motion Supply,11/26/2026,12/04/2026,SW-2210,"Proximity sensor, M12",EA,40,86,3440,USD,Open
+PO-2611-143,10,V023,Cedar Ridge Components,11/26/2026,12/02/2026,RF-0320,Stainless mounting bracket,EA,30,19.4,582,USD,Open
+PO-2611-143,20,V023,Cedar Ridge Components,11/26/2026,12/04/2026,RF-0320,Stainless mounting bracket,EA,60,19.4,1164,USD,Open
+PO-2611-143,30,V023,Cedar Ridge Components,11/26/2026,12/06/2026,RF-0320,Stainless mounting bracket,EA,60,19.4,1164,USD,Open
+PO-2611-144,10,V058,Lakeview Parts & Freight,11/27/2026,12/05/2026,MC-0160,24 V power supply,EA,20,145,2900,USD,Open
+PO-2611-144,20,V058,Lakeview Parts & Freight,11/27/2026,12/05/2026,FREIGHT,Domestic freight,EA,1,180,180,USD,Open
+PO-2611-145,10,V031,Harbor Run Industrial,11/27/2026,12/06/2026,KT-3500,"Timing pulley, 35 teeth",EA,20,33.4,668,USD,Open
+PO-2611-146,10,V058,Lakeview Parts & Freight,11/28/2026,12/07/2026,EN-0140,Incremental encoder,EA,12,216,2592,USD,Open
+PO-2611-147,10,V023,Cedar Ridge Components,11/30/2026,12/07/2026,FB-0408,Flange adapter plate,EA,10,67.5,675,USD,Open
+PO-2611-148,10,V046,Buckeye Motion Supply,11/30/2026,12/07/2026,RN-M10,"Stainless locknut, M10",EA,80,1.35,108,USD,Open
+PO-2611-149,10,V031,Harbor Run Industrial,11/30/2026,12/12/2026,KT-3500,"Timing pulley, 35 teeth",EA,50,33.4,1670,USD,Open

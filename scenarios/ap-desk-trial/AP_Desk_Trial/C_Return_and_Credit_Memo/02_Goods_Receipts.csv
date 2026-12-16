@@ -1,0 +1,7 @@
+﻿Receipt No.,Receipt Line,Transaction Date,PO No.,PO Line,Vendor ID,Vendor Name,Item No.,Item Description,UOM,Quantity Change,Transaction Type,Posting Status,Warehouse,Original Receipt No.,Warehouse Notes
+RC-9301,10,12/01/2026,PO-6410,10,VN-027,Fairbank Industrial Supply,MC-128,Motor coupling 1/2 in.,EA,40,PO Receipt,Posted,DAY-MAIN,,
+RT-130,10,12/04/2026,PO-6410,10,VN-027,Fairbank Industrial Supply,MC-128,Motor coupling 1/2 in.,EA,-8,Vendor Return,Posted,DAY-MAIN,RC-9301,"RMA 80215, wrong bore"
+RC-9302,10,12/01/2026,PO-6411,10,VN-041,Miami Valley Motion,BL-060,Flanged bearing 5/8 in.,EA,30,PO Receipt,Posted,DAY-MAIN,,
+RT-131,10,12/04/2026,PO-6411,10,VN-041,Miami Valley Motion,BL-060,Flanged bearing 5/8 in.,EA,-5,Vendor Return,Posted,DAY-MAIN,RC-9302,"RMA 8832, short credit pending"
+RC-9303,10,12/07/2026,PO-6412,10,VN-067,Summit Line Electric,DS-115,Photoelectric sensor,EA,8,PO Receipt,Posted,DAY-MAIN,,
+RC-9304,10,12/07/2026,PO-6413,10,VN-027,Fairbank Industrial Supply,FT-205,Push-in tube fitting 1/4 in.,EA,20,PO Receipt,Posted,DAY-MAIN,,

@@ -1,0 +1,251 @@
+.fba-source + .fba-source {
+  border-top: 1px solid var(--line);
+  margin-top: 6px;
+}
+.fba-caption {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 14px;
+}
+.fba-caption:empty {
+  display: none;
+}
+.fba-results .report-head {
+  padding-bottom: 10px;
+  flex-wrap: wrap;
+}
+.fba-report-actions .primary,
+.fba-swap button {
+  white-space: nowrap;
+}
+.fba-report-actions {
+  margin-left: auto;
+}
+.fba-export {
+  position: relative;
+}
+.fba-export-options {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  width: min(310px, 100vw - 64px);
+  padding: 5px;
+  z-index: 2;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 8px 26px #172c1c20;
+}
+.fba-export-options button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  border: 0;
+}
+.fba-export-options button:hover {
+  background: var(--soft);
+}
+.fba-export-options small {
+  display: block;
+  font-weight: 400;
+}
+.fba-column-fields {
+  display: grid;
+  gap: 7px;
+  margin: 9px 0;
+  font-size: 12px;
+}
+.fba-column-fields select,
+.fba-columns > label select {
+  width: 100%;
+}
+.fba-columns > label {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+}
+.fba-columns > button:first-child {
+  margin-top: 4px;
+}
+.fba-results .panel {
+  margin: 0 0 12px;
+}
+.fba-notes {
+  margin: 8px 0;
+  font-size: 13px;
+  color: var(--warn);
+  overflow-wrap: anywhere;
+}
+.fba-gross {
+  font-size: 13px;
+  color: var(--warn);
+  font-weight: 650;
+}
+.fba-results .panel label small,
+.fba-inline-cost small {
+  display: block;
+}
+.fba-group-by {
+  margin-left: auto;
+  font-size: 13px;
+  align-self: center;
+  padding-bottom: 6px;
+}
+.fba-group-by select {
+  display: inline-block;
+}
+.fba-equation {
+  color: var(--ink);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.fba-results .tabs {
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+.fba-results .tabs small {
+  display: block;
+  color: var(--muted);
+  font-weight: 450;
+}
+.fba-group {
+  border-bottom: 1px solid var(--line);
+}
+.fba-group-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.fba-group-toggle {
+  width: 100%;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  text-align: left;
+  display: grid;
+  grid-template-columns: auto minmax(9rem, 1fr) minmax(8rem, 1.5fr) auto;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+  padding: 12px 4px;
+  overflow-wrap: anywhere;
+}
+.fba-group-toggle:hover {
+  background: var(--soft);
+}
+.fba-group-toggle strong:last-child {
+  font-variant-numeric: tabular-nums;
+}
+.fba-group-toggle small {
+  display: block;
+  color: var(--muted);
+}
+.fba-group-action {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  padding-right: 4px;
+}
+.fba-group-action button {
+  white-space: nowrap;
+}
+.fba-badge {
+  display: inline-block;
+  color: var(--warn);
+  font-weight: 600;
+  font-size: 12px;
+}
+.fba-urgent {
+  color: var(--critical);
+  white-space: nowrap;
+}
+.fba-detail {
+  margin: 0 4px 12px;
+  padding: 14px;
+  background: var(--soft);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.fba-detail section + section {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding-top: 14px;
+}
+.fba-detail h3 {
+  margin: 0 0 6px;
+}
+.fba-detail p {
+  margin: 4px 0;
+}
+.fba-trail {
+  margin: 10px 0;
+}
+.fba-trail summary {
+  cursor: pointer;
+}
+.fba-scroll {
+  overflow: auto;
+  max-height: 20rem;
+}
+.fba-trail table {
+  border-collapse: collapse;
+  text-align: left;
+}
+.fba-trail th,
+.fba-trail td {
+  border-bottom: 1px solid var(--line);
+  padding: 4px 16px 4px 0;
+  white-space: nowrap;
+}
+.fba-inline-cost {
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.fba-inline-cost input {
+  width: 110px;
+}
+.fba-draft {
+  display: block;
+  width: 100%;
+  min-height: 12rem;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  margin-top: 5px;
+}
+.fba-list + .fba-caption {
+  margin-top: 10px;
+}
+.fba-workbench .formats,
+.fba-workbench .sample-row .actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 730px) {
+  .fba-results .tabs {
+    overflow: visible;
+    gap: 4px;
+  }
+  .fba-results .tabs button {
+    flex: 1 1 45%;
+    white-space: normal;
+    padding: 7px 3px;
+  }
+  .fba-group-head {
+    display: block;
+  }
+  .fba-group-toggle {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .fba-group-toggle > span:nth-child(3) {
+    grid-column: 2 / 4;
+    grid-row: 2;
+  }
+  .fba-group-action {
+    justify-content: flex-start;
+    padding: 0 0 10px 18px;
+  }
+}

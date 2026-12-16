@@ -44,19 +44,23 @@
 | 内部字段 ID | 必填 | 自动识别列名别名（兼容 QBO / NetSuite / Epicor / 手工表） | 数据清洗规则 |
 | :--- | :---: | :--- | :--- |
 | `po_number` | 是 | `PO Number`, `PO #`, `PO_No`, `Document Number`, `Order #`, `Purchase Order` | 去首尾空格，保留前导零；建立去前缀索引（如 `PO-1042` 与 `1042` 可互认） |
+| `po_line` | 否 | `PO Line`, `PO Line No`, `Line` | 校验账单的采购行引用；同一 SKU 在多个采购行时支持分行核对 |
 | `vendor_name` | 是 | `Vendor`, `Vendor Name`, `Supplier`, `Company Name` | 标准化大小写与常见后缀（`Inc.`, `LLC`, `Co.`）用于跨单比对 |
 | `sku` | 否* | `SKU`, `Item`, `Part Number`, `Part #`, `Item Code`, `Product` | 去空格大写；若为空则退化为按行号或整单金额匹配 |
 | `description` | 否 | `Description`, `Memo`, `Item Description` | 保留原文供人工并排核对 |
 | `ordered_qty` | 是 | `Ordered Qty`, `Qty`, `Quantity`, `PO Qty`, `Order Qty` | 解析千分位数字，支持小数数量 |
 | `unit_price` | 是 | `Unit Price`, `Rate`, `Unit Cost`, `PO Price`, `Agreed Price` | 剥离 `$ / € / £ / ,`，转为 4 位定点整数运算 |
-| `agreed_freight` | 否 | `Agreed Freight`, `Freight Cap`, `Shipping Allowance`, `Max Freight` | 缺省视为 `$0.00`（或以 PO 内 `FREIGHT` 明细行为准） |
+| `agreed_freight` | 否 | `Agreed Freight`, `Freight Cap`, `Shipping Allowance`, `Max Freight` | 无明确文本条款时优先使用此数值；无此列时可用 PO 的运费明细金额 |
+| `freight_terms` | 否 | `Freight Terms`, `Shipping Terms`, `Freight Allowance Terms` | 识别 `Cap $45` / `Max $45` / `Up to $45` 及 `FFA over $1,500` 等条款 |
+| `uom` | 否 | `UOM`, `Unit of Measure`, `Unit` | 辅助区分无 SKU 的实物和运费行 |
 
 #### 表 2：Goods Receipts (`Receipt`，选填)
 | 内部字段 ID | 必填 | 自动识别列名别名 | 聚合规则 |
 | :--- | :---: | :--- | :--- |
 | `po_number` | 是 | `PO Number`, `PO #`, `Created From`, `Order Ref` | 关联至主 PO |
+| `po_line` | 否 | `PO Line`, `PO Line No` | 有行号时保留分行收货余额；无行号时保留 SKU 汇总 |
 | `sku` | 是 | `SKU`, `Item`, `Part Number`, `Part #` | 按 `po_number + sku` 汇总**累计实收数量（Cumulative Received Qty）** |
-| `received_qty` | 是 | `Received Qty`, `Qty Received`, `Accepted Qty`, `Quantity` | 多次分批收货自动求和，并在详情抽屉保留各批次收货日期与单号明细 |
+| `received_qty` | 是 | `Received Qty`, `Qty Received`, `Quantity Change`, `Accepted Qty`, `Quantity` | 允许正负冲销行，按 `PO + SKU` 汇总已过账数量；草稿状态不计入实收，净实收小于零时提示核查 |
 | `receipt_id` | 否 | `Receipt #`, `GRN`, `Packing Slip #`, `BOL #` | 用于详情证据溯源展示 |
 | `receipt_date` | 否 | `Receipt Date`, `Date Received`, `Date` | ISO 日期标准化 |
 
@@ -64,20 +68,24 @@
 | 内部字段 ID | 必填 | 自动识别列名别名 | 数据清洗规则 |
 | :--- | :---: | :--- | :--- |
 | `invoice_number` | 是 | `Invoice Number`, `Invoice #`, `Bill #`, `Ref No`, `Doc #` | 保留原始值，同时生成去噪指纹（剥离 `-R`, `_REV`, `/1`, 空格）用于查重 |
+| `voucher_number` | 否 | `AP Voucher No.`, `AP Voucher Number`, `Voucher No` | 内部应付凭证号；用于分组，供应商发票号仍用于查重 |
+| `payment_status` | 否 | `Payment Status`, `Bill Payment Status` | 已付款凭证计入累计开票，单列为历史且不进入本批导出 |
 | `invoice_date` | 否 | `Invoice Date`, `Bill Date`, `Date` | 用于 14 天窗口期换号重复账单判定 |
 | `vendor_name` | 是 | `Vendor`, `Vendor Name`, `Supplier` | 用于同供应商查重及串单校验 |
 | `po_number` | 否 | `PO Number`, `PO #`, `PO Ref`, `Customer PO` | 允许为空（为空时触发孤儿账单/OCR错位检测） |
+| `po_line` | 否 | `PO Line`, `PO Line No` | 错行或引用了其它 SKU 的行时暂缓；重复 SKU 缺行号时提示分摊 |
 | `sku` | 否 | `SKU`, `Item`, `Part Number`, `Part #` | 允许为空（供应商合并多行开一张总发票时常不填明细 SKU） |
 | `description` | 否 | `Description`, `Line Memo` | 用于识别 `Freight / Shipping / Handling` 附加费行 |
-| `billed_qty` | 是 | `Billed Qty`, `Qty`, `Quantity`, `Invoiced Qty` | 若合并开票无数量则默认按 `1` 计总额 |
+| `billed_qty` | 是 | `Billed Qty`, `Qty`, `Quantity`, `Invoiced Qty` | 允许负数量贷项通知单并冲减累计开票数量；单纯负金额的贷项只冲金额。若合并开票无数量则默认按 `1` 计总额 |
 | `unit_price` | 是 | `Unit Price`, `Rate`, `Billed Rate`, `Cost` | 4 位定点单价 |
-| `line_total` | 否 | `Amount`, `Line Total`, `Extended Amount`, `Total` | 若提供则同时校验 `billed_qty × unit_price ≈ line_total`（防发票自身算术错） |
+| `line_total` | 否 | `Line Amount`, `Amount`, `Line Total`, `Extended Amount`, `Total` | 允许负金额贷项通知单；以原始金额入账，并校验数量与单价计算结果（贷项金额可单独带负号） |
+| `uom` | 否 | `UOM`, `Unit of Measure`, `Unit` | 辅助区分无 SKU 的实物和运费行 |
 
 ---
 
-## 3. 核心匹配与 7 类异常检测算法规格
+## 3. 核心匹配与异常检测算法规格
 
-系统以**每张供应商发票（`Vendor + Invoice_Number`）为审核单元**，同时下钻到每一条明细行，按以下 7 条确定性规则打标并精确计算 **争议风险金额（At-Risk / Overbilled Amount `$`）**：
+有内部应付凭证号时，以同供应商的每张凭证为审核单元；没有时，按 `Vendor + Invoice_Number` 分组。结果按明细行标出异常和风险金额。同供应商的同一发票录入多个凭证时，相关未付凭证全部暂缓，重复付款金额按额外副本计一次。已过账收货而整张采购单在导出中无关联账单时，单列跟进，不进入付款队列。
 
 | 规则代码 | 异常名称 | 严重级 | 触发判定逻辑 | 风险金额计算公式 |
 | :--- | :--- | :---: | :--- | :--- |
@@ -85,13 +93,22 @@
 | **`E02`** | **超出 PO 订购总量开票**<br>*(Over-Billed vs. PO Qty)* | 🔴 `CRITICAL` | 累计开票数量 `> PO 订购数量 (Ordered Qty)`（未触发 E01 或在 2-Way 模式下生效） | `(累计开票数 - PO订购数) × 发票单价` |
 | **`E03`** | **单价超协议价 / 小数点漂移**<br>*(Unit Price Drift / 10x Decimal Error)* | 🔴 `CRITICAL` | `发票单价 - PO单价 > 单价容差`；若 `发票单价 / PO单价 ∈ [9.5, 10.5]`，额外高亮 **`10x Decimal Drift!`** 标签 | `(发票单价 - PO单价) × 本单有效可付数量` |
 | **`E04`** | **多行合并开票核对**<br>*(Consolidated PO Lines)*<br>*(破 `#251` 痛点)* | 🟡 `WARNING` 或 🔴 `CRITICAL` | 发票关联了有效 `PO #`，但未填明细 SKU（或单行对应 PO 多条 SKU）：引擎自动汇总该 PO 下所有订购行总额与已收货总额进行整单比对：<br>• 若 `发票金额 ≤ 已收货应计总额 + 容差` → 标 🟡 `WARNING: Consolidated Lines (Total Matches, Verify Line Breakdown)`（风险额 `$0`）；<br>• 若 `发票金额 > 已收货应计总额 + 容差` → 标 🔴 `CRITICAL: Consolidated Invoice Exceeds Received Value` | `max(0, 发票商品总额 - 该PO已收货应计总额)` |
-| **`E05`** | **约定外运费 / 附加费超标**<br>*(Unagreed Freight / Surcharge)*<br>*(破 `#251` 痛点)* | 🟡 `WARNING` 或 🔴 `CRITICAL` | 识别 `SKU` 或 `Description` 匹配 `/freight|shipping|handling|delivery|fuel surcharge/i` 的费用行，对比该 PO 的约定运费上限（默认 `$0` 或 PO 内运费行金额）；超出容差即触发（默认 `>$25` 标 🔴，`$0~$25` 标 🟡） | `发票运费金额 - PO约定运费金额` |
+| **`E05`** | **约定外运费 / 附加费超标**<br>*(Unagreed Freight / Surcharge)*<br>*(破 `#251` 痛点)* | 🟡 `WARNING` 或 🔴 `CRITICAL` | 已匹配商品和正常 SKU 优先保留为商品；运费通过费用码，或无 SKU、数量不超过 1、无实物单位且有明确费用描述识别。商品合并核对单独计算。费额与 PO 运费上限比对：满额包邮按商品订购额判断，达标后上限为 `$0`；否则使用明确的文本上限、数值或 PO 运费行。无条款及额度时默认 `$0`；有条款但额度不明时提示人工确认。 | `本单运费 - PO剩余运费额度` 的正差额 |
 | **`E06`** | **疑似重复发票（含改号重发）**<br>*(Suspected Duplicate Bill)*<br>*(破 `#270` 痛点)* | 🔴 `CRITICAL` | 满足以下任一条件：<br>1. **变体单号重发**：同供应商下，发票号剥离 `-R / _REV / -COPY / 空格 / 前导零` 后完全相同（如 `INV-8821` 与 `INV-8821-R`）；<br>2. **换号重发暗雷**：同供应商下发票号不同，但**发票总金额相差 `≤ $0.01`** 且（开票日期相距 `≤ 14` 天 或 指向同一 `PO #` 导致累计开票超 100%） | 该疑似重复发票的**整单总金额** |
 | **`E07`** | **无关联 PO 孤儿单 / OCR 单号填反**<br>*(Orphan Bill / PO-Invoice Swap)*<br>*(破 `#254` 痛点)* | 🟡 `WARNING` | 发票未填 `PO #` 或所填 `PO #` 在 PO 表中不存在。引擎额外交叉检索：**若该行的 `Invoice_Number` 恰好等于 PO 表中某张已知 `PO_Number`**，直接提示 `OCR Field Swap: PO # entered in Invoice # column!` | 该孤儿发票整单金额（列为待核实） |
+| **`PO_LINE`** | **采购行引用错误** | 🔴 `CRITICAL` | 发票填了 `PO Line` 且采购单有行号，但被引用的行不存在或该行 SKU 不符。有效行号优先使用该行的价格和可分配收货量。`PO + SKU` 跨多行却缺少分行依据时，报 `E04` 人工分摊。 | 引用错误本身不计金额差额，独立计算数量及价格差异 |
 
 ---
 
 ## 4. 实时容差控制与人工裁决工作流
+
+### 4.0 导入容错与复核金额
+
+- CSV／Excel 在前 20 行寻找业务表头，保留前导零；忽略分节标题和汇总行。连续分组明细可继承同单主键，新的发票不会继承上一张发票的 PO。
+- 金额用四位定点运算，支持会计括号、尾随负号和常见千分位格式。缺一项数量或单价可用行金额反推；重复整单金额可由行数量和单价还原。
+- 同额、同供应商、近日期只作查重候选。有效 PO 不同或一张缺 PO 时，不会据此拦另一张；有部分收货额度可覆盖时，按真实短收差额报告。
+- 退货冲减正式收货，待过账／待质检另列。贷项从付款队列排除，单独提供可冲销清单和引用原发票的欠冲差额。缺失 PO 或无效采购行的金额列为待核实敞口，和确认的风险分开。
+- 税费、运费和折扣独立分类；明确的数字运费额度优先于文本条款。包装等价仅在单位、倍率、单价和行金额均有依据时提示确认。
 
 ### 4.1 顶部实时容差调节条（无需重新传表，拖动即刻重算）
 * **单价容差（Price Tolerance）**：默认 `$0.02` 或 `0.5%`（取较大值，自动过滤四舍五入分位毛刺；支持一键切换 `$0.00 严格匹配` / `1%` / `2%`）。

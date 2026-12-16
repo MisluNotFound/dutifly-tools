@@ -1,0 +1,19 @@
+﻿Receipt No.,Receipt Line,Transaction Date,PO No.,PO Line,Vendor ID,Vendor Name,Item No.,Item Description,UOM,Quantity Change,Transaction Type,Posting Status,Warehouse,Original Receipt No.,Warehouse Notes
+GR-26-419,10,11/30/2026,PO-2611-138,10,V023,Cedar Ridge Components,PN-4408,"Air regulator, G1/4",EA,50,PO Receipt,Posted,DAY-MAIN,,
+GR-26-428,10,12/02/2026,PO-2611-143,10,V023,Cedar Ridge Components,RF-0320,Stainless mounting bracket,EA,30,PO Receipt,Posted,DAY-MAIN,,
+GR-26-433,10,12/03/2026,PO-2611-140,10,V031,Harbor Run Industrial,CB-1500,"Motor cable, 5 ft",EA,60,PO Receipt,Posted,DAY-MAIN,,
+GR-26-436,10,12/04/2026,PO-2611-142,10,V046,Buckeye Motion Supply,SW-2210,"Proximity sensor, M12",EA,40,PO Receipt,Posted,DAY-MAIN,,
+GR-26-441,10,12/04/2026,PO-2611-138,10,V023,Cedar Ridge Components,PN-4408,"Air regulator, G1/4",EA,30,PO Receipt,Posted,DAY-MAIN,,
+GR-26-441,20,12/04/2026,PO-2611-138,20,V023,Cedar Ridge Components,FT-0810,"Push-to-connect union, 8 mm",EA,40,PO Receipt,Posted,DAY-MAIN,,
+GR-26-442,10,12/04/2026,PO-2611-143,20,V023,Cedar Ridge Components,RF-0320,Stainless mounting bracket,EA,60,PO Receipt,Posted,DAY-MAIN,,
+GR-26-448,10,12/05/2026,PO-2611-139,10,V046,Buckeye Motion Supply,BR-6062,"Deep-groove ball bearing, 62 x 16 mm",EA,72,PO Receipt,Posted,DAY-MAIN,,Balance on next shipment
+GR-26-448,20,12/05/2026,PO-2611-139,20,V046,Buckeye Motion Supply,RN-M10,"Stainless locknut, M10",EA,16,PO Receipt,Posted,DAY-MAIN,,
+GR-26-449,10,12/05/2026,PO-2611-141,10,V023,Cedar Ridge Components,HG-1205,"Nylon cable carrier, 12 x 5 mm",FT,100,PO Receipt,Posted,DAY-MAIN,,
+GR-26-450,10,12/05/2026,PO-2611-144,10,V058,Lakeview Parts & Freight,MC-0160,24 V power supply,EA,20,PO Receipt,Posted,DAY-MAIN,,
+GR-26-453,10,12/06/2026,PO-2611-143,30,V023,Cedar Ridge Components,RF-0320,Stainless mounting bracket,EA,60,PO Receipt,Posted,DAY-MAIN,,
+GR-26-454,10,12/06/2026,PO-2611-145,10,V031,Harbor Run Industrial,KT-3500,"Timing pulley, 35 teeth",EA,20,PO Receipt,Posted,DAY-MAIN,,
+RT-26-19,10,12/07/2026,PO-2611-141,10,V023,Cedar Ridge Components,HG-1205,"Nylon cable carrier, 12 x 5 mm",FT,-10,Vendor Return,Posted,DAY-MAIN,GR-26-449,Cracked side plates; returned
+GR-26-459,10,12/07/2026,PO-2611-146,10,V058,Lakeview Parts & Freight,EN-0140,Incremental encoder,EA,12,PO Receipt,Draft,DAY-MAIN,,Pending QC sign-off
+GR-26-462,10,12/07/2026,PO-2611-147,10,V023,Cedar Ridge Components,FB-0408,Flange adapter plate,EA,10,PO Receipt,Posted,DAY-MAIN,,
+GR-26-463,10,12/07/2026,PO-2611-148,10,V046,Buckeye Motion Supply,RN-M10,"Stainless locknut, M10",EA,80,PO Receipt,Posted,DAY-MAIN,,
+GR-26-464,10,12/07/2026,PO-2611-149,10,V031,Harbor Run Industrial,KT-3500,"Timing pulley, 35 teeth",EA,20,PO Receipt,Posted,DAY-MAIN,,Remaining 30 due next week

@@ -1,0 +1,39 @@
+{
+  "name": "dutifly-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "deploy:lan": "bash deploy/publish.sh",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test:browser:fba": "node tests/fba-browser.mjs",
+    "build:bank:offline": "node deploy/build-bank-offline.mjs",
+    "test:browser:cards": "node tests/cards-browser.mjs",
+    "test:browser:bank": "node tests/bank-browser.mjs",
+    "test:browser:shopify": "node tests/shopify-browser.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "papaparse": "^5.5.3",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/papaparse": "^5",
+    "vite": "^7",
+    "typescript": "^5.9",
+    "tsx": "^4",
+    "playwright-core": "^1.56",
+    "tailwindcss": "^3.4",
+    "postcss": "^8",
+    "autoprefixer": "^10"
+  }
+}

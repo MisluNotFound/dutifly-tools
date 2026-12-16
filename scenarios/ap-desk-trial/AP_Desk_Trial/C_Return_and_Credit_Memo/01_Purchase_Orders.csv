@@ -1,0 +1,5 @@
+﻿PO No.,PO Line,Vendor ID,Vendor Name,Order Date,Item No.,Item Description,UOM,Ordered Qty,Unit Cost (USD),Line Amount (USD),Currency
+PO-6410,10,VN-027,Fairbank Industrial Supply,11/20/2026,MC-128,Motor coupling 1/2 in.,EA,40,24,960.00,USD
+PO-6411,10,VN-041,Miami Valley Motion,11/20/2026,BL-060,Flanged bearing 5/8 in.,EA,30,12,360.00,USD
+PO-6412,10,VN-067,Summit Line Electric,11/20/2026,DS-115,Photoelectric sensor,EA,8,42,336.00,USD
+PO-6413,10,VN-027,Fairbank Industrial Supply,11/20/2026,FT-205,Push-in tube fitting 1/4 in.,EA,20,5,100.00,USD

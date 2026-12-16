@@ -1,0 +1,10 @@
+Invoice #,Vendor,PO #,Invoice Date,SKU,Description,Billed Qty,Unit Price
+INV-9012,Apex Fasteners LLC,PO-2041,2026-11-28,FLG-304-M8,Flange,100,18.5
+INV-4410,Midwest Packaging Co.,PO-2042,2026-11-28,,Corrugated boxes per PO,1,2400
+INV-4410,Midwest Packaging Co.,PO-2042,2026-11-28,FREIGHT,Freight & fuel surcharge,1,145
+INV-7731,Precision Valve Corp,PO-2043,2026-11-28,VALVE-04,Precision valve,200,42.5
+INV-3308,Omega Bearings Inc,PO-2044,2026-11-28,BRG-62,Bearing,120,13
+INV-3308-R,Omega Bearings Inc,PO-2044,2026-12-04,BRG-62,Bearing,120,13
+PO-2045,Delta Industrial Supply,,2026-11-28,COUPLER,Coupler,20,31
+INV-4812,Northline Tools,PO-2046,2026-11-28,BIT-8,Drill bit,50,2
+INV-1122,Cedar Works,PO-2047,2026-11-28,CAP-12,Pipe cap,20,12

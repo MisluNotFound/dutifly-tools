@@ -1,0 +1,7 @@
+﻿AP Voucher No.,Invoice Line,Vendor Invoice No.,Invoice Date,Vendor ID,Vendor Name,PO No.,PO Line,Item No.,Item Description,UOM,Billed Qty,Unit Cost (USD),Line Amount (USD),Currency,Payment Status,Document Type,Original Vendor Invoice No.
+AP-4920,10,FB-88510,12/02/2026,VN-027,Fairbank Industrial Supply,PO-6410,10,MC-128,Motor coupling 1/2 in.,EA,40,24,960.00,USD,Paid,Invoice,
+AP-4921,10,MV-44277,12/02/2026,VN-041,Miami Valley Motion,PO-6411,10,BL-060,Flanged bearing 5/8 in.,EA,30,12,360.00,USD,Paid,Invoice,
+AP-4950,10,FB-CM-80215,12/07/2026,VN-027,Fairbank Industrial Supply,PO-6410,10,MC-128,Motor coupling 1/2 in.,EA,-8,24,-192.00,USD,Open,Credit Memo,FB-88510
+AP-4951,10,MV-CM-8832,12/07/2026,VN-041,Miami Valley Motion,PO-6411,10,BL-060,Flanged bearing 5/8 in.,EA,-3,12,-36.00,USD,Open,Credit Memo,MV-44277
+AP-4952,10,SE-3194,12/07/2026,VN-067,Summit Line Electric,PO-6412,10,DS-115,Photoelectric sensor,EA,8,42,336.00,USD,Open,Invoice,
+AP-4953,10,FB-88621,12/08/2026,VN-027,Fairbank Industrial Supply,PO-6413,10,FT-205,Push-in tube fitting 1/4 in.,EA,20,5,100.00,USD,Open,Invoice,

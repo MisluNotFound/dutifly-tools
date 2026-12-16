@@ -1,0 +1,9 @@
+﻿AP Voucher No.,Invoice Line,Vendor Invoice No.,Invoice Date,Vendor ID,Vendor Name,PO No.,PO Line,Item No.,Item Description,UOM,Billed Qty,Unit Cost (USD),Line Amount (USD),Currency,Payment Status,Document Type,Original Vendor Invoice No.
+AP-4800,10,F-86311,12/01/2026,VN-027,Fairbank Industrial Supply,PO-6210,10,RG-317,Air regulator 3/8 in.,EA,24,34.25,822.00,USD,Paid,Invoice,
+AP-4850,10,F-86402,12/07/2026,VN-027,Fairbank Industrial Supply,PO-6210,10,RG-317,Air regulator 3/8 in.,EA,24,34.25,822.00,USD,Open,Invoice,
+AP-4850,20,F-86402,12/07/2026,VN-027,Fairbank Industrial Supply,PO-6210,20,GS-201,Buna-N gasket,EA,100,1.15,115.00,USD,Open,Invoice,
+AP-4851,10,10438,12/07/2026,VN-041,Miami Valley Motion,PO-6211,10,BL-060,Flanged bearing 5/8 in.,EA,30,12,360.00,USD,Open,Invoice,
+AP-4852,10,10438,12/07/2026,VN-067,Summit Line Electric,PO-6212,10,CB-101,Control cable 100 ft,RL,6,88.25,529.50,USD,Open,Invoice,
+AP-4853,10,F-86409,12/07/2026,VN-027,Fairbank Industrial Supply,PO-6213,10,PN-011,Control enclosure 12 x 10 in.,EA,12,26.5,318.00,USD,Open,Invoice,
+AP-4853,20,F-86409,12/07/2026,VN-027,Fairbank Industrial Supply,PO-6213,20,FREIGHT,Inbound freight,EA,1,45,45.00,USD,Open,Invoice,
+AP-4854,10,MV-51120,12/08/2026,VN-041,Miami Valley Motion,PO-6214,10,BX-322,Corrugated shipper 32 in.,EA,24,4.8,115.20,USD,Open,Invoice,

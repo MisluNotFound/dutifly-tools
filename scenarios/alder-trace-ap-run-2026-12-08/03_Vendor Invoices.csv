@@ -1,0 +1,17 @@
+﻿AP Voucher No.,Invoice Line,Vendor Invoice No.,Invoice Date,Vendor ID,Vendor Name,PO No.,PO Line,Item No.,Invoice Description,UOM,Billed Qty,Unit Cost (USD),Line Amount (USD),Currency,Payment Status
+AP-26-1621,10,CR-261130-07,11/30/2026,V023,Cedar Ridge Components,PO-2611-138,10,PN-4408,"Air regulator, G1/4",EA,50,38.5,1925,USD,Paid
+AP-26-1668,10,CR-261204-18,12/04/2026,V023,Cedar Ridge Components,PO-2611-138,10,PN-4408,"Air regulator, G1/4",EA,30,38.5,1155,USD,Open
+AP-26-1668,20,CR-261204-18,12/04/2026,V023,Cedar Ridge Components,PO-2611-138,20,FT-0810,"Push-to-connect union, 8 mm",EA,40,5.2,208,USD,Open
+AP-26-1671,10,HR-261204-05,12/04/2026,V031,Harbor Run Industrial,PO-2611-140,10,CB-1500,"Motor cable, 5 ft",EA,60,50.5,3030,USD,Open
+AP-26-1673,10,BM-261204-09,12/04/2026,V046,Buckeye Motion Supply,PO-2611-142,10,SW-2210,"Proximity sensor, M12",EA,40,86,3440,USD,Open
+AP-26-1676,10,BM-261205-11,12/05/2026,V046,Buckeye Motion Supply,PO-2611-139,10,BR-6062,"Deep-groove ball bearing, 62 x 16 mm",EA,100,17.2,1720,USD,Open
+AP-26-1676,20,BM-261205-11,12/05/2026,V046,Buckeye Motion Supply,PO-2611-139,20,RN-M10,"Stainless locknut, M10",EA,16,1.35,21.6,USD,Open
+AP-26-1678,10,CR-261205-20,12/05/2026,V023,Cedar Ridge Components,PO-2611-141,10,HG-1205,"Nylon cable carrier, 12 x 5 mm",FT,100,12.6,1260,USD,Open
+AP-26-1680,10,LV-261205-08,12/05/2026,V058,Lakeview Parts & Freight,PO-2611-144,10,MC-0160,24 V power supply,EA,20,145,2900,USD,Open
+AP-26-1680,20,LV-261205-08,12/05/2026,V058,Lakeview Parts & Freight,PO-2611-144,20,FREIGHT,Freight,EA,1,230,230,USD,Open
+AP-26-1683,10,BM-261204-09,12/04/2026,V046,Buckeye Motion Supply,PO-2611-142,10,SW-2210,"Proximity sensor, M12",EA,40,86,3440,USD,Open
+AP-26-1686,10,CR-261206-22,12/06/2026,V023,Cedar Ridge Components,PO-2611-143,,RF-0320,Mounting brackets - weekly shipment total,EA,150,19.4,2910,USD,Open
+AP-26-1690,10,LV-261207-12,12/07/2026,V058,Lakeview Parts & Freight,PO-2611-146,10,EN-0140,Incremental encoder,EA,12,216,2592,USD,Open
+AP-26-1693,10,CR-261207-25,12/07/2026,V023,Cedar Ridge Components,PO-2611-147,90,FB-0408,Flange adapter plate,EA,10,67.5,675,USD,Open
+AP-26-1695,10,BM-261207-03,12/07/2026,V046,Buckeye Motion Supply,PO-2611-148,10,RN-M10,"Stainless locknut, M10",EA,80,1.35,108,USD,Open
+AP-26-1697,10,HR-261207-08,12/07/2026,V031,Harbor Run Industrial,PO-2611-149,10,KT-3500,"Timing pulley, 35 teeth",EA,20,33.4,668,USD,Open

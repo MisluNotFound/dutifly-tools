@@ -1,0 +1,21 @@
+[Unit]
+Description=Dutifly Micro-Tools static site
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+RuntimeDirectory=dutifly-tools
+LogsDirectory=dutifly-tools
+ExecStart=/usr/sbin/apache2 -f /srv/dutifly-tools/httpd.conf -DFOREGROUND
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target
