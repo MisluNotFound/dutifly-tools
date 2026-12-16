@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# 仅用于公司内网验收站（硬编码了 192.168.1.69:8080，由 publish.sh 远程执行）。
+# 公网部署直接托管 `npm run build` 生成的 `dist/` 静态目录即可。
 set -euo pipefail
 umask 022
 

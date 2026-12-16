@@ -26,7 +26,21 @@ npm run dev
 
 `npm test` 运行规则与解析回归；`npm run build` 输出可部署的静态站。官网嵌入代码、三张截图点位、免费样表和浏览器验收步骤见 [首款工具交付包](./docs/05-launch-kit.md)。
 
-## 内网首发
+## 公网与静态托管部署
+
+本项目为 100% 纯静态前端站（无后端、无环境变量）。公网或第三方环境部署时**不要运行 `deploy:lan`**，直接构建并托管 `dist/` 目录即可：
+
+```sh
+npm ci
+npm run build   # 产出纯静态 dist/ 目录，可直接部署至 Cloudflare Pages / Vercel / Nginx / 对象存储
+```
+
+- 独立域名（如 `tools.dutifly.com`）开箱即用；若通过反代挂在官网主站子路径且主站已占用 `/assets/`，上线前在 `vite.config.ts` 调整 `build.assetsDir` 或 `base` 即可。
+- 官网文章通过 `?embed=1` 内嵌时，请在反代/CDN 侧放行允许嵌入的域名（勿全局设置 `X-Frame-Options: DENY`）。
+
+## 内网首发（仅公司内网验收用）
+
+> `deploy/` 目录下的脚本与 `httpd.conf` 硬编码了内网验收机 `192.168.1.69:8080`，仅用于公司内网验收，公网部署请参考上节直接取 `dist/`。
 
 在 `192.168.1.69` 上预览：[工具首页](http://192.168.1.69:8080/) · [三单核对器](http://192.168.1.69:8080/tools/3-way-match-checker/) · [FBA 入仓短少快检器](http://192.168.1.69:8080/tools/fba-inbound-discrepancy-checker/) · [Shopify 库存 CSV 检查器](http://192.168.1.69:8080/tools/shopify-inventory-csv-checker/)。
 

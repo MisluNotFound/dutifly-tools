@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# 仅用于公司内网验收站（硬编码了 192.168.1.69:8080）。
+# 公网或第三方环境部署无需运行此脚本，直接执行 `npm ci && npm run build` 托管生成的 `dist/` 静态目录即可。
 set -euo pipefail
 
 destination=root@192.168.1.69
